@@ -10,61 +10,53 @@
 <title>Capítulos · Catholic Land Movement España (borrador)</title>
 <link rel="stylesheet" href="../estilo.css">
 <style>
-@font-face{font-family:'Germania One';font-weight:400;font-display:swap;src:url(../fuentes/germania-one-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya';font-weight:500;font-display:swap;src:url(../../../fuentes/alegreya-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya';font-weight:700;font-display:swap;src:url(../../../fuentes/alegreya-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya';font-style:italic;font-weight:500;font-display:swap;src:url(../../../fuentes/alegreya-latin-500-italic.woff2) format('woff2')}
-@font-face{font-family:'Alegreya SC';font-weight:700;font-display:swap;src:url(../../../fuentes/alegreya-sc-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(../../../fuentes/alegreya-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya Sans';font-weight:500;font-display:swap;src:url(../../../fuentes/alegreya-sans-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(../../../fuentes/alegreya-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Crimson Pro';font-weight:300;font-display:swap;src:url(../fuentes/crimson-pro-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Crimson Pro';font-weight:300;font-style:italic;font-display:swap;src:url(../fuentes/crimson-pro-latin-300-italic.woff2) format('woff2')}
+@font-face{font-family:'Crimson Pro';font-weight:400;font-display:swap;src:url(../fuentes/crimson-pro-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Crimson Pro';font-weight:600;font-display:swap;src:url(../fuentes/crimson-pro-latin-600-normal.woff2) format('woff2')}
 </style>
 </head>
 <body>
 <div class="borrador"><b>Borrador</b> · Propuesta de trabajo para la web del CLM en España. No es una página oficial.</div>
+<div style="position:relative">
 <header class="top">
   <div class="wrap">
-    <a class="marca" href="../"><img src="../../../fotos/clm-logo-300.webp" width="300" height="168" alt="Catholic Land Movement"><span>España</span></a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('abierto');this.setAttribute('aria-expanded',o)">Menú</button>
-    <nav id="menu" aria-label="Principal"><a href="../capitulos/" aria-current=page>Encuentra tu capítulo</a><a href="../eventos/">Eventos</a><a href="../recursos/">Recursos</a><a href="../noticias/">Noticias</a><a href="../contacto/">Contacto</a><a href="../donar/">Donar</a><a href="https://catholiclandmovement.softr.app/login" rel="noopener">Portal de responsables</a></nav>
+    <a class="marca" href="../">Catholic Land Movement<small>España</small></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');this.setAttribute('aria-expanded',n.classList.toggle('abierto'))">Menú</button>
+    <nav id="menu" aria-label="Principal"><a href="../capitulos/" class="destacado">Encuentra tu capítulo</a><a href="../donar/">Donar</a><a href="../eventos/">Eventos</a><a href="../recursos/">Recursos</a><a href="https://catholiclandmovement.info/store-1" rel="noopener">Tienda</a><a href="../noticias/">Sala de prensa</a><a href="https://catholiclandmovement.softr.app/login" rel="noopener">Portal de responsables</a><a href="../contacto/">Contacto</a></nav>
   </div>
 </header>
 <main>
-<section class="cabecera" style="background-image:linear-gradient(rgba(20,24,14,.62),rgba(20,24,14,.62)),url(https://images.squarespace-cdn.com/content/v1/6237d87c0535bc447f326ef7/8d33426c-d726-4e7b-a57d-c827e41d252d/Jean-Franc%CC%A7ois_Millet_-_Potato_Planters_-_Google_Art_Project.jpg?format=2500w)"><div class="wrap"><p class="antetitulo">Encuentra tu capítulo</p><h1>Capítulos en España</h1><p class=lead>Un capítulo es un grupo local de familias que se apoyan, aprenden juntas y comparten la fe y el trabajo del campo.</p></div></section>
+<section class="cabecera" style="background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.squarespace-cdn.com/content/v1/6237d87c0535bc447f326ef7/8d33426c-d726-4e7b-a57d-c827e41d252d/Jean-Franc%CC%A7ois_Millet_-_Potato_Planters_-_Google_Art_Project.jpg?format=2500w')"><div class="wrap"><h1>Encuentra tu capítulo</h1><p class=lead>¿No sabes cuál es tu capítulo? Búscalo en el mapa o escríbenos y te pondremos en contacto con el más cercano.</p></div></section>
 <section>
   <div class="wrap">
-    <div class="mapa">Mapa de capítulos <span class="pendiente">Pendiente: mapa de España con los capítulos</span></div>
-    <div class="rejilla r3" style="margin-top:2rem">
+    <div class="mapa"><div>Mapa de capítulos de España<br><span class="pendiente">Pendiente</span></div></div>
+    <div class="rejilla r3" style="margin-top:2.5rem">
       <article class="tarjeta"><span class="zona">Norte</span><h3>[Capítulo]</h3><p>Localidad · responsable · contacto</p><p><span class="pendiente">Pendiente</span></p></article><article class="tarjeta"><span class="zona">Centro</span><h3>[Capítulo]</h3><p>Localidad · responsable · contacto</p><p><span class="pendiente">Pendiente</span></p></article><article class="tarjeta"><span class="zona">Sur</span><h3>[Capítulo]</h3><p>Localidad · responsable · contacto</p><p><span class="pendiente">Pendiente</span></p></article><article class="tarjeta"><span class="zona">Este</span><h3>[Capítulo]</h3><p>Localidad · responsable · contacto</p><p><span class="pendiente">Pendiente</span></p></article><article class="tarjeta"><span class="zona">Islas</span><h3>[Capítulo]</h3><p>Localidad · responsable · contacto</p><p><span class="pendiente">Pendiente</span></p></article>
-      <article class="tarjeta discontinua"><span class="zona">¿No hay ninguno cerca?</span><h3>Funda uno</h3><p>Si no hay un capítulo cerca de ti, quizá Dios te está invitando a empezarlo. El movimiento da a los nuevos responsables formación, materiales listos para usar y acompañamiento en sus primeras reuniones.</p><a href="../contacto/">Escríbenos</a></article>
+      <article class="tarjeta discontinua"><span class="zona">¿No hay ninguno cerca?</span><h3>Funda uno</h3><p>Si no hay un capítulo cerca de ti, quizá Dios te está invitando a empezarlo. El movimiento da a los nuevos responsables formación, materiales y acompañamiento.</p><a href="../contacto/">Escríbenos</a></article>
     </div>
   </div>
 </section>
-<section class="alt">
+<svg class="onda" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,38 C240,8 420,4 720,30 S1200,58 1440,22"/></svg>
+<section>
   <div class="wrap">
-    <p class="antetitulo">Cómo crece un capítulo</p>
-    <h2>De un grupo de amigos a una institución viva</h2>
+    <h2 class="centro" style="margin-bottom:2.5rem">Cómo crece un capítulo</h2>
     <div class="rejilla r3">
-      <article class="tarjeta"><span class="zona">Fase I · 0–2 años</span><h3>Comunidad informal</h3><p>Conocerse, reunir a los católicos interesados en la vida agraria y compartir saberes y oficios básicos.</p></article>
-      <article class="tarjeta"><span class="zona">Fase II · 2–5 años</span><h3>Entidad formalizada</h3><p>El capítulo se constituye, puede tener bienes y organizar compras en común y proyectos locales.</p></article>
-      <article class="tarjeta"><span class="zona">Fase III · 5–10 años</span><h3>Economía local</h3><p>Granjas demostrativas y centros de formación donde los principios del movimiento se viven, se enseñan y se transmiten.</p></article>
+      <article class="pilar"><h3>Comunidad informal</h3><p><b>0–2 años.</b> Conocerse, reunir a los católicos interesados en la vida agraria y compartir saberes y oficios básicos.</p></article>
+      <article class="pilar"><h3>Entidad formalizada</h3><p><b>2–5 años.</b> El capítulo se constituye, puede tener bienes y organizar compras en común y proyectos locales.</p></article>
+      <article class="pilar"><h3>Economía local</h3><p><b>5–10 años.</b> Granjas demostrativas y centros de formación donde los principios del movimiento se viven, se enseñan y se transmiten.</p></article>
     </div>
   </div>
 </section>
 </main>
-<footer>
-  <div class="wrap pie">
-    <div>
-      <p class="lema">Catholic Land Movement · España</p>
+</div>
+<footer class="pie-cuadro" style="background-image:url('https://images.squarespace-cdn.com/content/v1/6237d87c0535bc447f326ef7/c4377654-27ce-4c61-a85a-576a843919d2/Edward_Hicks_-_The_Cornell_Farm.jpg?format=2500w')">
+  <div class="wrap">
+    <div class="pie-caja">
+      <p>El Catholic Land Movement en España <span class="pendiente">Pendiente: forma jurídica, NIF y si los donativos desgravan</span></p>
+      <p><a href="https://catholiclandmovement.info" rel="noopener">catholiclandmovement.info</a></p>
     </div>
-    <nav aria-label="Pie">
-      <a href="../capitulos/">Encuentra tu capítulo</a><a href="../eventos/">Eventos</a><a href="../recursos/">Recursos</a><a href="../noticias/">Noticias</a><a href="../contacto/">Contacto</a>
-      <a href="../donar/">Donar</a>
-      <a href="https://catholiclandmovement.info/store-1" rel="noopener">Tienda (internacional)</a>
-      <a href="https://catholiclandmovement.softr.app/login" rel="noopener">Portal de responsables</a>
-      <a href="https://catholiclandmovement.info" rel="noopener">CLM internacional</a>
-    </nav>
-    <p class="legal"><span class="pendiente">Pendiente: entidad jurídica en España, NIF y régimen fiscal de los donativos</span></p>
+    <nav class="pie-nav" aria-label="Pie"><a href="../capitulos/" class="destacado">Encuentra tu capítulo</a><a href="../donar/">Donar</a><a href="../eventos/">Eventos</a><a href="../recursos/">Recursos</a><a href="https://catholiclandmovement.info/store-1" rel="noopener">Tienda</a><a href="../noticias/">Sala de prensa</a><a href="https://catholiclandmovement.softr.app/login" rel="noopener">Portal de responsables</a><a href="../contacto/">Contacto</a></nav>
   </div>
 </footer>
 </body>
