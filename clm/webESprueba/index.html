@@ -3,353 +3,123 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- BORRADOR DE TRABAJO de la web del CLM en España. No enlazado desde ninguna página y bloqueado a buscadores. -->
+<!-- BORRADOR DE TRABAJO de la web del CLM en España. No enlazado desde ningún sitio y bloqueado a buscadores. -->
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="referrer" content="no-referrer">
-<title>Catholic Land Movement España · Borrador</title>
-<meta name="description" content="Borrador de trabajo de la web del Catholic Land Movement en España.">
-<meta property="og:title" content="Catholic Land Movement España (borrador)">
-<meta property="og:description" content="Volver a la tierra, juntos. Borrador de trabajo.">
-<link rel="preload" href="../../fuentes/alegreya-sc-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../fuentes/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<title>Inicio · Catholic Land Movement España (borrador)</title>
+<link rel="stylesheet" href="estilo.css">
 <style>
-@font-face{font-family:'Alegreya';font-style:normal;font-weight:500;font-display:swap;src:url(../../fuentes/alegreya-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya';font-style:normal;font-weight:700;font-display:swap;src:url(../../fuentes/alegreya-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:500;font-display:swap;src:url(../../fuentes/alegreya-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:700;font-display:swap;src:url(../../fuentes/alegreya-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Alegreya';font-style:italic;font-weight:500;font-display:swap;src:url(../../fuentes/alegreya-latin-500-italic.woff2) format('woff2')}
-@font-face{font-family:'Alegreya SC';font-style:normal;font-weight:500;font-display:swap;src:url(../../fuentes/alegreya-sc-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya SC';font-style:normal;font-weight:700;font-display:swap;src:url(../../fuentes/alegreya-sc-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:400;font-display:swap;src:url(../../fuentes/alegreya-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:500;font-display:swap;src:url(../../fuentes/alegreya-sans-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:700;font-display:swap;src:url(../../fuentes/alegreya-sans-latin-700-normal.woff2) format('woff2')}
-:root{
-  color-scheme:light;
-  --verde:#303F21;--verde-2:#46592F;--verde-claro:#E7EADB;
-  --pergamino:#F4EEDF;--pergamino-2:#EBE2CB;--blanco:#FFFDF7;
-  --tinta:#1F1D17;--tinta-2:#5A5344;--linea:#D9CFB5;
-  --ocre:#9A7426;--granate:#7E2F25;
-  --f-display:"Alegreya","Iowan Old Style",Georgia,serif;
-  --f-sc:"Alegreya SC","Alegreya",Georgia,serif;
-  --f-body:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--pergamino);color:var(--tinta);font-family:var(--f-body);font-size:1.125rem;line-height:1.65;-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}
-a{color:var(--verde)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--ocre);outline-offset:3px}
-.wrap{max-width:64rem;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--f-display);font-weight:700;line-height:1.15;color:var(--verde);margin:0 0 .6em}
-h2{font-size:clamp(1.8rem,4vw,2.5rem)}
-h3{font-size:1.35rem}
-.antetitulo{font-family:var(--f-sc);font-weight:700;letter-spacing:.12em;font-size:.95rem;color:var(--ocre);margin:0 0 .4rem}
-p{margin:0 0 1em}
-.lead{font-size:1.25rem;color:var(--tinta-2)}
-
-/* Aviso de borrador */
-.borrador{background:var(--granate);color:#fff;text-align:center;font-size:.95rem;padding:.45rem 1rem;letter-spacing:.02em}
-.borrador b{font-family:var(--f-sc);letter-spacing:.1em}
-
-/* Cabecera */
-.top{position:sticky;top:0;z-index:10;background:rgba(244,238,223,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.5rem}
-.marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--verde)}
-.marca img{height:40px;width:auto;mix-blend-mode:multiply}
-.marca span{font-family:var(--f-sc);font-weight:700;font-size:1.05rem;letter-spacing:.08em}
-.top nav{display:flex;gap:1.1rem;flex-wrap:wrap;justify-content:flex-end}
-.top nav a{text-decoration:none;color:var(--tinta-2);font-weight:500;font-size:1rem;border-bottom:2px solid transparent}
-.top nav a:hover{color:var(--verde);border-bottom-color:var(--ocre)}
-.top nav a.btn-mini{color:#fff;background:var(--verde);padding:.2rem .8rem;border-radius:3px;border:0}
-@media (max-width:760px){.top nav a:not(.btn-mini){display:none}.marca span{display:none}}
-
-/* Portada */
-.hero{position:relative;color:#fff;background:var(--verde)}
-.hero{background:radial-gradient(ellipse at 80% 20%,#46592F 0%,#303F21 60%)}
-.grabado{background:var(--blanco);border-radius:4px;padding:1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.grabado img{mix-blend-mode:multiply}
-.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
-@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}}
-.hero .wrap{position:relative;padding-block:clamp(4rem,12vw,8rem)}
-.hero h1{color:#fff;font-size:clamp(2.4rem,6.5vw,4.2rem);max-width:15ch}
-.hero .antetitulo{color:#E9D59A}
-.hero p{font-size:1.3rem;max-width:36rem;color:#F4EEDF}
-.botones{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
-.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:3px;font-weight:700;text-decoration:none;font-size:1.05rem}
-.btn-claro{background:var(--pergamino);color:var(--verde)}
-.btn-borde{border:2px solid #F4EEDF;color:#fff}
-.btn-verde{background:var(--verde);color:#fff}
-
-section{padding-block:clamp(3rem,8vw,5rem)}
-.alt{background:var(--blanco);border-block:1px solid var(--linea)}
-.dos{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,5vw,3.5rem);align-items:center}
-@media (max-width:760px){.dos{grid-template-columns:1fr}}
-.foto{border-radius:4px;box-shadow:0 1px 0 var(--linea),0 10px 30px rgba(48,63,33,.15)}
-.cita{font-family:var(--f-display);font-style:italic;font-size:1.3rem;color:var(--verde);border-left:3px solid var(--ocre);padding-left:1rem;margin:1.5rem 0}
-.cita small{display:block;font-family:var(--f-body);font-style:normal;font-size:.95rem;color:var(--tinta-2);margin-top:.3rem}
-
-/* Pilares */
-.pilares{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2rem}
-@media (max-width:900px){.pilares{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.pilares{grid-template-columns:1fr}}
-.pilar{background:var(--pergamino);border:1px solid var(--linea);border-top:4px solid var(--verde);padding:1.3rem 1.2rem;border-radius:3px}
-.pilar .num{font-family:var(--f-sc);color:var(--ocre);font-weight:700;letter-spacing:.1em;font-size:.9rem}
-.pilar h3{margin:.2rem 0 .5rem}
-.pilar p{font-size:1.02rem;margin:0}
-
-/* Talleres */
-.etiquetas{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
-.etiquetas li{background:var(--verde-claro);color:var(--verde);border-radius:99px;padding:.25rem .9rem;font-weight:500;font-size:1rem}
-
-/* Fases */
-.fases{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2rem;counter-reset:f}
-@media (max-width:760px){.fases{grid-template-columns:1fr}}
-.fase{background:var(--blanco);border:1px solid var(--linea);padding:1.2rem;border-radius:3px}
-.fase .plazo{font-family:var(--f-sc);font-weight:700;color:var(--ocre);letter-spacing:.08em;font-size:.9rem}
-.fase p{font-size:1.02rem;margin:0}
-
-/* Capítulos */
-.capitulos{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.1rem;margin-top:2rem}
-.capitulo{background:var(--pergamino);border:1px solid var(--linea);padding:1.3rem;border-radius:3px}
-.capitulo .zona{font-family:var(--f-sc);font-weight:700;letter-spacing:.08em;color:var(--ocre);font-size:.9rem}
-.capitulo h3{margin:.2rem 0 .4rem}
-.capitulo p{font-size:1.02rem;margin:0 0 .5rem}
-.capitulo.nuevo{border-style:dashed;background:transparent}
-.pendiente{display:inline-block;background:#FBEFD2;color:#7A5A12;border:1px dashed #C9A54A;font-size:.85rem;font-weight:700;padding:.05rem .5rem;border-radius:3px;letter-spacing:.02em}
-
-/* Evento */
-.evento{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;background:var(--blanco);border:1px solid var(--linea);border-left:5px solid var(--granate);padding:1.4rem;border-radius:3px;margin-top:1.6rem}
-.fecha{text-align:center;font-family:var(--f-display);color:var(--granate);line-height:1}
-.fecha b{display:block;font-size:2.8rem}
-.fecha span{font-family:var(--f-sc);font-weight:700;letter-spacing:.1em;font-size:.95rem}
-.evento h3{margin:0 0 .3rem}
-.evento p{margin:0;font-size:1.02rem}
-
-/* Bendición */
-.bendicion{background:var(--verde);color:var(--pergamino)}
-.bendicion h2{color:#fff}
-.bendicion .antetitulo{color:#E9D59A}
-.cartas{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.6rem}
-@media (max-width:760px){.cartas{grid-template-columns:1fr}}
-.carta{border:1px solid rgba(244,238,223,.3);padding:1.3rem;border-radius:3px}
-.carta .ano{font-family:var(--f-display);font-size:2.2rem;font-weight:700;color:#E9D59A;line-height:1}
-.carta p{font-size:1.05rem}
-.carta .firma{font-size:.95rem;opacity:.8;margin:0}
-
-/* Preguntas */
-details{border-bottom:1px solid var(--linea);padding:.9rem 0}
-summary{cursor:pointer;font-family:var(--f-display);font-weight:700;font-size:1.2rem;color:var(--verde);list-style:none;display:flex;justify-content:space-between;gap:1rem}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--ocre);font-size:1.5rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{margin:.6rem 0 0;color:var(--tinta-2)}
-
-/* Únete */
-.unete{text-align:center}
-.unete .lead{max-width:40rem;margin-inline:auto}
-.unete .botones{justify-content:center}
-
-footer{background:var(--tinta);color:#CFC6B0;font-size:.98rem;padding-block:2.5rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:flex-start}
-footer a{color:#F4EEDF}
-footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-size:1.15rem}
+@font-face{font-family:'Alegreya SC';font-weight:700;font-display:swap;src:url(../../fuentes/alegreya-sc-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(../../fuentes/alegreya-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:500;font-display:swap;src:url(../../fuentes/alegreya-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(../../fuentes/alegreya-sans-latin-700-normal.woff2) format('woff2')}
 </style>
 </head>
 <body>
-
 <div class="borrador"><b>Borrador</b> · Propuesta de trabajo para la web del CLM en España. No es una página oficial.</div>
-
 <header class="top">
   <div class="wrap">
-    <a class="marca" href="#inicio"><img src="../../fotos/clm-logo-300.webp" width="300" height="168" alt="Catholic Land Movement"><span>España</span></a>
-    <nav aria-label="Secciones">
-      <a href="#movimiento">El movimiento</a>
-      <a href="#pilares">Pilares</a>
-      <a href="#capitulos">Capítulos</a>
-      <a href="#eventos">Eventos</a>
-      <a href="#preguntas">Preguntas</a>
-      <a class="btn-mini" href="#unete">Únete</a>
-    </nav>
+    <a class="marca" href=""><img src="../../fotos/clm-logo-300.webp" width="300" height="168" alt="Catholic Land Movement"><span>España</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('abierto');this.setAttribute('aria-expanded',o)">Menú</button>
+    <nav id="menu" aria-label="Principal"><a href="capitulos/">Encuentra tu capítulo</a><a href="eventos/">Eventos</a><a href="recursos/">Recursos</a><a href="noticias/">Noticias</a><a href="contacto/">Contacto</a><a class="btn-mini" href="donar/">Donar</a></nav>
   </div>
 </header>
+<main>
 
-<main id="inicio">
-
-<div class="hero">
-  <div class="wrap">
+<section class="hero">
+  <div class="wrap hero-grid">
     <div>
-    <p class="antetitulo">Catholic Land Movement · España</p>
-    <h1>Volver a la tierra, juntos</h1>
-    <p>Acompañamos a familias católicas que quieren vivir en el campo, en una tierra propia y productiva, con Cristo en el centro. Y que no quieren hacerlo solas.</p>
-    <div class="botones">
-      <a class="btn btn-claro" href="#capitulos">Encuentra tu capítulo</a>
-      <a class="btn btn-borde" href="#movimiento">Conoce el movimiento</a>
-    </div>
+      <p class="antetitulo">Catholic Land Movement · España</p>
+      <h1>Facilitar el reasentamiento rural de familias católicas en tierras productivas que sean de su propiedad.</h1>
+      <p>Muchas familias católicas desean una vida en el campo con Cristo en el centro, pero la ven fuera de su alcance. El movimiento les ofrece una red, una visión y apoyo para hacerla posible.</p>
+      <div class="botones"><a class="btn btn-claro" href="capitulos/">Encuentra tu capítulo</a><a class="btn btn-borde" href="#pilares">Conoce el movimiento</a></div>
     </div>
     <div class="grabado"><img src="../../fotos/clm-logo-600.webp" width="600" height="337" alt="Catholic Land Movement"></div>
   </div>
-</div>
-
-<section id="movimiento">
-  <div class="wrap dos">
-    <div>
-      <p class="antetitulo">Por qué existimos</p>
-      <h2>Lo que ya está escrito en el corazón</h2>
-      <p>Muchas familias católicas desean la belleza y la sencillez de la vida rural, pero la ven fuera de su alcance: no saben por dónde empezar, les faltan los oficios y, sobre todo, se sienten solas.</p>
-      <p>El <strong>Catholic Land Movement</strong> (Movimiento Católico por el Campo) ofrece comunidad, red de apoyo y orientación para que ese deseo se haga realidad: vivir en granjas o terrenos productivos que sean de su propiedad.</p>
-      <p>No se trata solo de mudarse al campo, sino de recuperar lo que se ha perdido: el contacto real con la tierra, con los demás y con Dios. Empezando desde donde uno está, con lo que tiene. Un árbol plantado con un vecino, una comida compartida alrededor del fuego, un niño que aprende de dónde vienen los alimentos.</p>
-      <p class="cita">Cosas pequeñas, hechas con gran amor.</p>
-    </div>
-    <div><p class="cita" style="font-size:1.5rem">«Solo la estabilidad que arraiga en un patrimonio propio hace de la familia la célula más perfecta de la sociedad.»<small>Pío XII, radiomensaje de Pentecostés, 1941 (traducción propia)</small></p></div>
-  </div>
 </section>
 
-<section id="pilares" class="alt">
+<section id="pilares">
   <div class="wrap">
     <p class="antetitulo">Nuestros cuatro pilares</p>
     <h2>Reasentar, educar, hermanar, glorificar</h2>
-    <p class="lead">Los capítulos son el lugar donde los cuatro pilares del movimiento cobran vida.</p>
-    <div class="pilares">
-      <article class="pilar"><span class="num">I</span><h3>Reasentamiento</h3><p>Ayudar a las familias a establecerse en el campo, en tierra propia: asesoramiento en la transición, valoración de fincas y planificación de la granja familiar.</p></article>
-      <article class="pilar"><span class="num">II</span><h3>Educación</h3><p>Formar a los laicos en el orden doméstico, los oficios agrarios y las tradiciones artesanas necesarias para sacar adelante una granja familiar católica.</p></article>
-      <article class="pilar"><span class="num">III</span><h3>Hermandad</h3><p>Tejer una red de apoyo práctico, espiritual e intelectual entre granjas católicas y quienes buscan establecerse. Ninguna granja se sostiene sola.</p></article>
-      <article class="pilar"><span class="num">IV</span><h3>Glorificación de Dios</h3><p>Poner a Cristo en el centro de la vida rural por la oración, la liturgia y los sacramentos, ofreciendo a Dios el trabajo de cada día.</p></article>
+    <div class="rejilla r4">
+      <article class="tarjeta pilar"><span class="num">I</span><h3>Reasentamiento</h3><p>Restaurar la propiedad rural católica ayudando a las familias a establecerse en el campo y apoyando en lo práctico a los hogares productivos.</p></article>
+      <article class="tarjeta pilar"><span class="num">II</span><h3>Educación</h3><p>Formar a los laicos en el gobierno de la casa, el trabajo del campo y los oficios artesanos que necesita una granja familiar.</p></article>
+      <article class="tarjeta pilar"><span class="num">III</span><h3>Hermandad</h3><p>Tejer una red de apoyo práctico, espiritual e intelectual entre las familias ya asentadas y las que empiezan o las ayudan.</p></article>
+      <article class="tarjeta pilar"><span class="num">IV</span><h3>Glorificación</h3><p>Recuperar las tradiciones de la Iglesia ligadas a la vida agraria y dar gracias a Dios, dador de todo bien.</p></article>
     </div>
   </div>
 </section>
 
-<section id="que-hacemos">
-  <div class="wrap" style="max-width:48rem">
-    <div>
-      <p class="antetitulo">Qué hacemos</p>
-      <h2>Aprender haciendo, rezar trabajando</h2>
-      <p><strong>Talleres.</strong> Jornadas prácticas organizadas por cada capítulo o en encuentros regionales:</p>
-      <ul class="etiquetas">
-        <li>Huerto y jardín</li><li>Ganadería de autoconsumo</li><li>Conservas</li><li>Carpintería</li><li>Caza y pesca</li><li>Doctrina social de la Iglesia</li><li>Grupos de oración</li>
-      </ul>
-      <p style="margin-top:1.2rem"><strong>Encuentros.</strong> Familias de distintos capítulos se reúnen para rezar, compartir su trabajo y aprender unas de otras.</p>
-      <p><strong>Trabajo en común.</strong> Ayuda mutua entre granjas: siembras, cosechas, obras.</p>
-    </div>
-  </div>
-</section>
-
-<section id="crecer" class="alt">
+<section class="alt" id="participa">
   <div class="wrap">
-    <p class="antetitulo">Cómo crece un capítulo</p>
-    <h2>De un grupo de amigos a una institución viva</h2>
-    <div class="fases">
-      <article class="fase"><span class="plazo">Fase I · 0–2 años</span><h3>Comunidad informal</h3><p>Conocerse, identificar a los católicos interesados en la vida agraria y compartir saberes y oficios básicos.</p></article>
-      <article class="fase"><span class="plazo">Fase II · 2–5 años</span><h3>Entidad formalizada</h3><p>El capítulo se constituye, puede tener bienes y organizar compras en común y proyectos locales.</p></article>
-      <article class="fase"><span class="plazo">Fase III · 5–10 años</span><h3>Economía local</h3><p>Granjas demostrativas y centros de formación donde los principios del movimiento se viven, se enseñan y se transmiten.</p></article>
+    <p class="antetitulo">Participa</p>
+    <h2>Cómo empezar</h2>
+    <div class="rejilla r2">
+      <article class="tarjeta grande"><h3>Únete a un capítulo</h3><p>Los capítulos crean comunidad, organizan talleres y jornadas de trabajo en común y comparten oficios entre sus miembros.</p><a class="btn btn-verde" href="capitulos/">Mapa de capítulos</a></article>
+      <article class="tarjeta grande"><h3>Ven a un encuentro</h3><p>Encuentros nacionales y talleres, además de reuniones más pequeñas organizadas por cada capítulo.</p><a class="btn btn-verde" href="eventos/">Próximos eventos</a></article>
     </div>
   </div>
 </section>
 
-<section id="capitulos">
+<section class="bendicion">
   <div class="wrap">
-    <p class="antetitulo">Capítulos en España</p>
-    <h2>Encuentra tu capítulo</h2>
-    <p class="lead">El movimiento está naciendo en España. Estos son los capítulos y grupos en marcha.</p>
-    <div class="capitulos">
-      <article class="capitulo">
-        <span class="zona">Norte de España</span>
-        <h3>Northern Spain</h3>
-        <p>Capítulo del norte de España.</p>
-        <p><span class="pendiente">Pendiente: localidad y contacto</span></p>
-      </article>
-      <article class="capitulo">
-        <span class="zona">Comunidad de Madrid</span>
-        <h3>Madrid</h3>
-        <p>Grupo «Movimiento Agrario Católico – Madrid».</p>
-        <p><span class="pendiente">Pendiente: confirmar estado y contacto</span></p>
-      </article>
-      <article class="capitulo">
-        <span class="zona">Otras zonas</span>
-        <h3>[Capítulo]</h3>
-        <p>Plantilla para añadir más capítulos: zona, localidad y correo de contacto.</p>
-        <p><span class="pendiente">Pendiente</span></p>
-      </article>
-      <article class="capitulo nuevo">
-        <span class="zona">¿No hay ninguno cerca?</span>
-        <h3>Funda uno</h3>
-        <p>Si no hay un capítulo en tu zona, quizá Dios te está invitando a empezarlo. El movimiento da formación, materiales y acompañamiento a los nuevos responsables.</p>
-        <p><a href="#unete">Escríbenos</a></p>
-      </article>
+    <p class="antetitulo">Bendición papal</p>
+    <h2>Con la bendición de la Iglesia</h2>
+    <div class="rejilla r2">
+      <div class="carta"><div class="ano">1933</div><p>Pío XI concede su bendición apostólica a las Catholic Land Associations de Gran Bretaña y a su obra de devolver la vida sana al campo.</p><p class="firma">Carta del cardenal Pacelli, 1 de julio de 1933</p></div>
+      <div class="carta"><div class="ano">2025</div><p>León XIV reconoce el Catholic Land Movement y extiende esa misma bendición apostólica a sus miembros, que continúan hoy esta obra.</p><p class="firma">Secretaría de Estado, 18 de noviembre de 2025</p></div>
     </div>
   </div>
 </section>
 
-<section id="eventos" class="alt">
+<section id="galeria">
   <div class="wrap">
-    <p class="antetitulo">Próximos eventos</p>
-    <h2>Encuentros</h2>
-    <div class="evento">
-      <div class="fecha"><b>··</b><span>fecha</span></div>
-      <div>
-        <h3>[Nombre del encuentro]</h3>
-        <p>Lugar · Capítulo organizador. Breve descripción y forma de confirmar asistencia. <span class="pendiente">Pendiente</span></p>
-      </div>
-    </div>
+    <p class="antetitulo">Galería</p>
+    <h2>La vida en los capítulos</h2>
+    <div class="galeria"><div class="hueco">Foto</div><div class="hueco">Foto</div><div class="hueco">Foto</div><div class="hueco">Foto</div><div class="hueco">Foto</div><div class="hueco">Foto</div><div class="hueco">Foto</div><div class="hueco">Foto</div></div>
+    <p><span class="pendiente">Pendiente: fotos de encuentros, huertos y granjas de los capítulos españoles, con permiso de quien salga</span></p>
   </div>
 </section>
 
-<section class="bendicion" id="bendicion">
-  <div class="wrap">
-    <p class="antetitulo">Con la bendición de la Iglesia</p>
-    <h2>Una historia que continúa</h2>
-    <p>El movimiento tiene sus raíces en la Inglaterra de los años treinta, cuando G. K. Chesterton, Hilaire Belloc y el dominico Vincent McNabb animaron a las familias a volver al campo. Hoy se ha renovado y cuenta con capítulos en Estados Unidos, Europa, América Latina, Australia y África.</p>
-    <div class="cartas">
-      <div class="carta">
-        <div class="ano">1933</div>
-        <p>Pío XI concede su bendición apostólica a las Catholic Land Associations de Gran Bretaña y a su obra de «restaurar la vida sana del campo».</p>
-        <p class="firma">Carta del cardenal Pacelli, 1 de julio de 1933</p>
-      </div>
-      <div class="carta">
-        <div class="ano">2025</div>
-        <p>León XIV extiende esa misma bendición a los miembros del Catholic Land Movement, que continúan hoy esta obra apostólica.</p>
-        <p class="firma">Secretaría de Estado, 18 de noviembre de 2025</p>
-      </div>
-    </div>
+<section class="alt" id="donar">
+  <div class="wrap estrecho centro">
+    <p class="antetitulo">Haz un donativo</p>
+    <h2>Toda ayuda es bienvenida</h2>
+    <p class="lead">Los donativos sostienen la administración, la creación de capítulos, los materiales de formación, los encuentros, los talleres y las becas para asistir a ellos.</p>
+    <a class="btn btn-verde" href="donar/">Donar</a>
   </div>
 </section>
 
-<section id="preguntas">
-  <div class="wrap" style="max-width:48rem">
-    <p class="antetitulo">Preguntas frecuentes</p>
-    <h2>Lo que nos suelen preguntar</h2>
-    <details><summary>¿Tengo que tener ya una granja?</summary><p>No. Muchos miembros viven todavía en la ciudad. Se empieza desde donde uno está: un huerto, unos talleres, conocer a otras familias.</p></details>
-    <details><summary>¿Qué relación tiene con el Catholic Land Movement internacional?</summary><p>Los capítulos españoles forman parte del Catholic Land Movement, con sede en Estados Unidos, que facilita formación, materiales y acompañamiento a los capítulos. <span class="pendiente">Pendiente: definir la estructura nacional</span></p></details>
-    <details><summary>¿Hay que pagar una cuota?</summary><p><span class="pendiente">Pendiente de definir</span></p></details>
-    <details><summary>¿Es solo para católicos?</summary><p><span class="pendiente">Pendiente de redactar</span></p></details>
-  </div>
-</section>
-
-<section id="unete" class="alt unete">
-  <div class="wrap">
-    <p class="antetitulo">Únete</p>
-    <h2>Da el primer paso</h2>
-    <p class="lead">Escribe al capítulo más cercano o déjanos tus datos y te pondremos en contacto con otras familias de tu zona.</p>
-    <div class="botones">
-      <a class="btn btn-verde" href="#capitulos">Ver capítulos</a>
-      <a class="btn btn-borde" style="border-color:var(--verde);color:var(--verde)" href="https://catholiclandmovement.info/join" rel="noopener">Formulario del CLM internacional</a>
-    </div>
-    <p style="margin-top:1.4rem"><span class="pendiente">Pendiente: correo de contacto nacional y formulario en español</span></p>
+<section class="isidro">
+  <div class="wrap estrecho centro">
+    <p class="cita grande">San Isidro Labrador, patrón de los agricultores, ruega por nosotros.</p>
+    <h2>Recibe noticias del movimiento</h2>
+    <p>Déjanos tus datos y te pondremos en contacto con el capítulo más cercano.</p>
+    <p><span class="pendiente">Pendiente: formulario en español (nombre, correo, provincia y situación familiar y agraria)</span></p>
   </div>
 </section>
 
 </main>
-
 <footer>
-  <div class="wrap">
+  <div class="wrap pie">
     <div>
-      <p class="lema">San Isidro Labrador, ruega por nosotros.</p>
+      <p class="lema">San Isidro Labrador, patrón de los agricultores, ruega por nosotros.</p>
       <p>Catholic Land Movement · España</p>
     </div>
-    <div>
-      <p><a href="https://catholiclandmovement.info" rel="noopener">catholiclandmovement.info</a></p>
-      <p>Borrador de trabajo</p>
-    </div>
+    <nav aria-label="Pie">
+      <a href="capitulos/">Encuentra tu capítulo</a><a href="eventos/">Eventos</a><a href="recursos/">Recursos</a><a href="noticias/">Noticias</a><a href="contacto/">Contacto</a>
+      <a href="donar/">Donar</a>
+      <a href="https://catholiclandmovement.info/store-1" rel="noopener">Tienda (internacional)</a>
+      <a href="https://catholiclandmovement.softr.app/login" rel="noopener">Portal de responsables</a>
+      <a href="https://catholiclandmovement.info" rel="noopener">CLM internacional</a>
+    </nav>
+    <p class="legal"><span class="pendiente">Pendiente: entidad jurídica en España, NIF y régimen fiscal de los donativos</span></p>
   </div>
 </footer>
-
 </body>
 </html>
