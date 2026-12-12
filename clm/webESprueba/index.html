@@ -11,8 +11,6 @@
 <meta name="description" content="Borrador de trabajo de la web del Catholic Land Movement en España.">
 <meta property="og:title" content="Catholic Land Movement España (borrador)">
 <meta property="og:description" content="Volver a la tierra, juntos. Borrador de trabajo.">
-<meta property="og:image" content="https://oraetlabora.farm/fotos/atardecer-900.webp">
-<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
 <link rel="preload" href="../../fuentes/alegreya-sc-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fuentes/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -66,7 +64,11 @@ p{margin:0 0 1em}
 
 /* Portada */
 .hero{position:relative;color:#fff;background:var(--verde)}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.hero{background:radial-gradient(ellipse at 80% 20%,#46592F 0%,#303F21 60%)}
+.grabado{background:var(--blanco);border-radius:4px;padding:1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.grabado img{mix-blend-mode:multiply}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}}
 .hero .wrap{position:relative;padding-block:clamp(4rem,12vw,8rem)}
 .hero h1{color:#fff;font-size:clamp(2.4rem,6.5vw,4.2rem);max-width:15ch}
 .hero .antetitulo{color:#E9D59A}
@@ -173,8 +175,8 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
 <main id="inicio">
 
 <div class="hero">
-  <img src="../../fotos/atardecer-900.webp" width="900" height="900" alt="">
   <div class="wrap">
+    <div>
     <p class="antetitulo">Catholic Land Movement · España</p>
     <h1>Volver a la tierra, juntos</h1>
     <p>Acompañamos a familias católicas que quieren vivir en el campo, en una tierra propia y productiva, con Cristo en el centro. Y que no quieren hacerlo solas.</p>
@@ -182,6 +184,8 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
       <a class="btn btn-claro" href="#capitulos">Encuentra tu capítulo</a>
       <a class="btn btn-borde" href="#movimiento">Conoce el movimiento</a>
     </div>
+    </div>
+    <div class="grabado"><img src="../../fotos/clm-logo-600.webp" width="600" height="337" alt="Catholic Land Movement"></div>
   </div>
 </div>
 
@@ -195,7 +199,7 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
       <p>No se trata solo de mudarse al campo, sino de recuperar lo que se ha perdido: el contacto real con la tierra, con los demás y con Dios. Empezando desde donde uno está, con lo que tiene. Un árbol plantado con un vecino, una comida compartida alrededor del fuego, un niño que aprende de dónde vienen los alimentos.</p>
       <p class="cita">Cosas pequeñas, hechas con gran amor.</p>
     </div>
-    <img class="foto" src="../../fotos/huevos-900.webp" width="900" height="900" loading="lazy" alt="Huevos y calabacines del día">
+    <div><p class="cita" style="font-size:1.5rem">«Solo la estabilidad que arraiga en un patrimonio propio hace de la familia la célula más perfecta de la sociedad.»<small>Pío XII, radiomensaje de Pentecostés, 1941 (traducción propia)</small></p></div>
   </div>
 </section>
 
@@ -214,8 +218,7 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
 </section>
 
 <section id="que-hacemos">
-  <div class="wrap dos">
-    <img class="foto" src="../../fotos/tractor-900.webp" width="900" height="900" loading="lazy" alt="Tractor en el campo">
+  <div class="wrap" style="max-width:48rem">
     <div>
       <p class="antetitulo">Qué hacemos</p>
       <h2>Aprender haciendo, rezar trabajando</h2>
@@ -248,10 +251,10 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
     <p class="lead">El movimiento está naciendo en España. Estos son los capítulos y grupos en marcha.</p>
     <div class="capitulos">
       <article class="capitulo">
-        <span class="zona">Castilla y León</span>
+        <span class="zona">Norte de España</span>
         <h3>Northern Spain</h3>
-        <p>Alaejos (Valladolid). Capítulo con sede en la granja OraEtLabora.farm.</p>
-        <p><a href="mailto:pablo@oraetlabora.farm">pablo@oraetlabora.farm</a></p>
+        <p>Capítulo del norte de España.</p>
+        <p><span class="pendiente">Pendiente: localidad y contacto</span></p>
       </article>
       <article class="capitulo">
         <span class="zona">Comunidad de Madrid</span>
@@ -280,10 +283,10 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
     <p class="antetitulo">Próximos eventos</p>
     <h2>Encuentros</h2>
     <div class="evento">
-      <div class="fecha"><b>26</b><span>dic 2026</span></div>
+      <div class="fecha"><b>··</b><span>fecha</span></div>
       <div>
-        <h3>Encuentro fraterno de Navidad</h3>
-        <p>Alaejos (Valladolid) · Capítulo Northern Spain. Taller, comida, vísperas y misa opcional. Confirmar asistencia en <a href="mailto:pablo@oraetlabora.farm">pablo@oraetlabora.farm</a>.</p>
+        <h3>[Nombre del encuentro]</h3>
+        <p>Lugar · Capítulo organizador. Breve descripción y forma de confirmar asistencia. <span class="pendiente">Pendiente</span></p>
       </div>
     </div>
   </div>
@@ -343,7 +346,7 @@ footer .lema{font-family:var(--f-display);font-style:italic;color:#E9D59A;font-s
     </div>
     <div>
       <p><a href="https://catholiclandmovement.info" rel="noopener">catholiclandmovement.info</a></p>
-      <p>Borrador alojado temporalmente en oraetlabora.farm</p>
+      <p>Borrador de trabajo</p>
     </div>
   </div>
 </footer>
